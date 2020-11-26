@@ -1,12 +1,12 @@
  # There will be a URL through which the user will come
  
- - SHhould be quick to load
+ - Should be quick to load
  
  # User has come to the page
  
- - Single Player (show it as a default page -> space / up+down to start the game)
+ - Single Player (show it as a default page -> space / up + down to start the game)
  - Login and Logout
-   - store the high-score of the use
+   - store the high-score of the user
  - Not logged in
    - LocalStorage
  - Multiplayer
@@ -23,7 +23,7 @@
  
  - How big should it be?
    - entire screen (with small footer)
-   - 80% of the viewport (l,r -> 10%)
+   - 80% of the viewport (l, r -> 10%)
      - Hamburger menu
      - Game pauses when the menu is clicked
    - Full-screen (translucent control buttons)
